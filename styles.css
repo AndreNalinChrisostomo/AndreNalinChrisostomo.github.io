@@ -78,6 +78,7 @@ img {
 
 .site-header nav {
   display: flex;
+  overflow-x: auto;
 }
 
 .language-switch {
@@ -109,7 +110,7 @@ img {
 
 .hero-copy,
 .hero-card {
-  padding: clamp(32px, 6vw, 76px);
+  padding: clamp(32px, 6vw, 76px) clamp(24px, 4.5vw, 76px);
 }
 
 .hero-copy {
@@ -137,7 +138,7 @@ p {
 
 h1 {
   margin-bottom: 28px;
-  font-size: clamp(2.8rem, 3.6vw, 5.1rem);
+  font-size: clamp(2.25rem, 3.6vw, 5.1rem);
   line-height: 0.9;
   text-transform: uppercase;
 }
@@ -472,6 +473,10 @@ h1 span,
   grid-template-columns: 1fr 1fr;
 }
 
+.split h2 {
+  overflow-wrap: anywhere;
+}
+
 .certificate-grid {
   grid-template-columns: repeat(4, 1fr);
 }
@@ -551,10 +556,6 @@ h1 span,
   .brand {
     min-height: 56px;
     border-bottom: 1px solid var(--line);
-  }
-
-  .site-header nav {
-    overflow-x: auto;
   }
 
   .language-switch {
